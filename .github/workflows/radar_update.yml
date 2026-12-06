@@ -27,16 +27,7 @@ on:
         description: 'Palavras Negativas separadas por vírgula (Ex: defeito, peças, tela trincada)'
         required: false
         type: string
-  schedule:
-    # Roda automaticamente às 07:00 e às 19:00 horário de Brasília (10:00 e 22:00 UTC)
-    - cron: '0 10,22 * * *'
-  push:
-    branches:
-      - main
-    paths-ignore:
-      - 'data/**'
-      - 'public/data/**'
-      - 'README.md'
+  # Automação pausada; execução apenas manual, se desejado.
 
 # Permissões necessárias para gravar no repo e publicar no GitHub Pages
 permissions:
